@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Turn notifications",
+    "description": "System desktop notifications in the ChatGPT/Codex style: the last assistant reply as the title and \"DSH finished a turn.\" as the body when a turn completes, plus alerts when an approval or a question awaits you. Click a notification to return to its session. Configure events, the focus condition, or send a test under Settings > General > Notifications. Windows hides banners while Do not disturb is on or a full-screen app is in front; the notification then waits in the notification center."
+  }
+}
